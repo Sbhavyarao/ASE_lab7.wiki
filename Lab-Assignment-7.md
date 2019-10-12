@@ -22,7 +22,6 @@
 5. Choose the connection method
 
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/3.PNG)
-
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/4.PNG)
 
 6. Created Database 
@@ -37,34 +36,33 @@
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/8.PNG)
 
 4. Created API service written CRUD functions.
-
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/9.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/10.PNG)
 
-5) Created CRUD functions in ts files.
+5. Created CRUD functions in ts files.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/11.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/12.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/13.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/14.PNG)
 
-6) Created www file in bin folder, added code to connect to port 3000.
+6. Created www file in bin folder, added code to connect to port 3000.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/15.PNG)
 
-7) Connected MongoDB database with our application. For that, we have an app.js file and added the path to connect to MongoDB.
+7. Connected MongoDB database with our application. For that, we have an app.js file and added the path to connect to MongoDB.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/16.PNG)
 
-8) Created Routes in customer.js file.
+8. Created Routes in customer.js file.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/17.PNG)
 
 # Sample Output:
-1) By default, the total number of customers are displayed.
+1. By default, the total number of customers are displayed.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/18.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/19.PNG)
 
-2) Added form validations for add customer form.
+2. Added form validations for add customer form.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/20.PNG)
 
-3) Too add a customer.
+3. Too add a customer.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/21.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/22.PNG)
 
@@ -74,7 +72,7 @@
 * Data is stored in MongoDB database.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/24.PNG)
 
-4) To update or delete customer data user has to click on the table row, which will navigate to the customer details page.
+4. To update or delete customer data user has to click on the table row, which will navigate to the customer details page.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/25.PNG)
 
 * Now on click of edit, all the fields will be enabled user can update the data.
@@ -82,7 +80,7 @@
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/27.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/28.PNG)
 
-5) For Deleting a customer user has to navigate to the customer details page by clicking on the customer data row.
+5. For Deleting a customer user has to navigate to the customer details page by clicking on the customer data row.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/29.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/30.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/31.PNG)
