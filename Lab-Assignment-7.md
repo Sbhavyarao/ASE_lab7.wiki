@@ -26,19 +26,18 @@
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/4.PNG)
 
 6. Created Database 
-
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/5.PNG)
 
 # Implementation:
-
-1) Created customer details, create customer, customer components.
-2) Configured routing modules in app.routing.modules.ts.
-3) UI code was written in for customer details, create customer, customer components.
+1. Created customer details, create customer, customer components.
+2. Configured routing modules in app.routing.modules.ts.
+3. UI code was written in for customer details, create customer, customer components.
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/6.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/7.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/8.PNG)
 
-4) Created API service written CRUD functions.
+4. Created API service written CRUD functions.
+
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/9.PNG)
 ![](https://github.com/Sbhavyarao/ASE_lab7/blob/master/Screenshots/10.PNG)
 
